@@ -1,0 +1,20 @@
+1: Call to empty returns the total amount entered.
+2: Canceled entry does not add to the amount returned by empty.
+3: Call to empty resets the total to zero.
+4: Call to cancel returns a map containing one coin entered.
+5: Call to cancel returns a map containing a mixture of coins entered. ( Entering 10c, 10c and 5c then pressing cancel is returning 2x10c and 1x5c and really not returning 1x25c)
+6: Call to cancel returns a map that does not contain a key for a coin not entered.
+7: Call to cancel clears the map.
+8: Call to buy clears the map.
+
+Daguanno (Even 2,4,6,8)
+2: Canceled entry does not add to the amount returned by empty.
+4: Call to cancel returns a map containing one coin entered.
+6: Call to cancel returns a map that does not contain a key for a coin not entered.
+8: Call to buy clears the map.
+
+Ewing (Odds 1,3,5,7)
+1: Call to empty returns the total amount entered. DONE
+3: Call to empty resets the total to zero. DONE
+5: Call to cancel returns a map containing a mixture of coins entered. ( Entering 10c, 10c and 5c then pressing cancel is returning 2x10c and 1x5c and really not returning 1x25c)
+7: Call to cancel clears the map.
